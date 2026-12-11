@@ -68,7 +68,7 @@ all_true_labels = []
 all_pred_labels = []
 best_val_accuracy = 0.0
 best_fold = -1
-BEST_MODEL_PATH = "stage2b_stratified_kfold_best.keras"
+BEST_MODEL_PATH = "old_files/stage2b_stratified_kfold_best.keras"
 
 for fold, (train_idx, test_idx) in enumerate(skf.split(image_paths, labels)):
 

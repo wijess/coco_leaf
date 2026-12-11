@@ -9,8 +9,8 @@ IMG_SIZE = 224
 stage1_model = load_model("coconut_finetuned_best.keras")          # Stage 1
 
 # Pick ONE of these for Stage 2b (or run both to compare, see below)
-stage2b_random_model = load_model("stage2b_random_split_model.keras")
-stage2b_kfold_model = load_model("stage2b_stratified_kfold_best.keras")  # once k-fold finishes
+stage2b_random_model = load_model("old_files/stage2b_random_split_model.keras")
+stage2b_kfold_model = load_model("old_files/stage2b_stratified_kfold_best.keras")  # once k-fold finishes
 
 
 def preprocess_image(image_path):

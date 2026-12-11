@@ -24,7 +24,6 @@ tf.random.set_seed(42)
 # ---- Stage 2b: binary nutrient-deficiency dataset ----
 dataset_dir = "dataset_stage2b"
 classes = ["negative", "positive"]   # negative=0 (no deficiency), positive=1 (deficiency present)
-
 IMG_SIZE = 224
 BATCH_SIZE = 16
 
